@@ -23,5 +23,5 @@ I build AI products that make decisions and explanations people can trust, with 
 
 PMP · PSPO · SAFe POPM · Google Generative AI Leader · Microsoft AI-900
 
-[LinkedIn](https://linkedin.com/in/akhil-singh-product-leader) · [Portfolio](https://akhilkrsingh-aipm.pages.dev)
+[LinkedIn](https://linkedin.com/in/akhil-singh-product-leader) · \[[Portfolio](https://portfolio.akhilkrsingh.workers.dev/)] · [GitHub](https://github.com/akhilkrsingh-aipm)
 
